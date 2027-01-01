@@ -1,18 +1,18 @@
 # Trust Me, King: Privacy Policy
 
-App: Trust Me, King (`tn.waelhanfi.trustmeking`). Publisher: Wael Hanfi. Last updated: December 31, 2026.
+App: Trust Me, King (`tn.waelhanfi.trustmeking`). Publisher: Wael Hanfi. Last updated: January 1, 2027.
 
 [Version française](#version-française)
 
 ## What the game saves on your phone
 
-Your hero's name, your progress, your coins and your settings are saved on your phone. The publisher does not receive them, unless you join the online ranking. Uninstalling the game deletes them. If Android backup is turned on, Google may keep a copy in your account.
+Your hero's name, your progress, your coins and your settings are saved on your phone. The publisher does not receive them, except for the online ranking data described below. Uninstalling the game deletes them. If Android backup is turned on, Google may keep a copy in your account.
 
 ## Online ranking
 
-The ranking is optional. If you tap "Join", the game sends your hero's name and colour, your score, your level and a randomly created identifier. Your name, score and level are visible to all players, so do not use your full real name. This data is stored by our hosting provider, Supabase, which also receives your IP address while you are connected.
+You enter the ranking automatically when you take your first castle. The game then sends your hero's name and colour, your score, your level and a randomly created identifier. Your name, score and level are visible to all players, so do not use your full real name. This data is stored by our hosting provider, Supabase, which also receives your IP address while you are connected.
 
-**Deleting your data:** open the ranking and tap "Leave the ranking". If you uninstalled the game, write to the address below with your hero's name and your score.
+**Deleting your data:** write to the address below with your hero's name and your score, and we will delete your entry. Uninstall the game too, otherwise it will send your score again the next time you play.
 
 ## Ads
 
@@ -40,13 +40,13 @@ waelhanfi14@gmail.com
 
 ### Ce que le jeu enregistre
 
-Le nom de ton héros, ta progression, tes jetons et tes réglages sont enregistrés sur ton téléphone. L'éditeur ne les reçoit pas, sauf si tu participes au classement en ligne. Désinstaller le jeu les efface. Si la sauvegarde Android est activée, Google peut en garder une copie dans ton compte.
+Le nom de ton héros, ta progression, tes jetons et tes réglages sont enregistrés sur ton téléphone. L'éditeur ne les reçoit pas, sauf les données du classement en ligne décrites ci-dessous. Désinstaller le jeu les efface. Si la sauvegarde Android est activée, Google peut en garder une copie dans ton compte.
 
 ### Le classement en ligne
 
-Il est facultatif. Si tu touches « Participer », le jeu envoie le nom et la couleur de ton héros, ton score, ton niveau et un identifiant créé au hasard. Ton nom, ton score et ton niveau sont visibles par tous les joueurs : n'utilise pas ton vrai nom complet. Ces données sont stockées chez l'hébergeur Supabase, qui reçoit aussi ton adresse IP pendant la connexion.
+Tu y entres automatiquement dès ton premier château pris. Le jeu envoie alors le nom et la couleur de ton héros, ton score, ton niveau et un identifiant créé au hasard. Ton nom, ton score et ton niveau sont visibles par tous les joueurs : n'utilise pas ton vrai nom complet. Ces données sont stockées chez l'hébergeur Supabase, qui reçoit aussi ton adresse IP pendant la connexion.
 
-**Supprimer tes données :** ouvre le classement et touche « Quitter le classement ». Si tu as désinstallé le jeu, écris à l'adresse ci-dessous avec le nom de ton héros et ton score.
+**Supprimer tes données :** écris à l'adresse ci-dessous avec le nom de ton héros et ton score, et ta ligne sera effacée. Désinstalle aussi le jeu, sinon il renverra ton score à ta prochaine partie.
 
 ### Les publicités
 
